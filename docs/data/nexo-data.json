@@ -1,6 +1,6 @@
 {
  "version_reglas": 5,
- "generado": "2026-11-25T16:58:32+00:00",
+ "generado": "2026-11-27T16:24:12+00:00",
  "reglas": {
   "tendencia": 0.015,
   "justificacion_tendencia": "Un tercio del ~5 % anual de aumento de derrames zoonóticos de alto impacto (Meadows y colegas, BMJ Global Health, 2023).",
@@ -16,13 +16,13 @@
    "regla": "Notas de Disease Outbreak News publicadas en las últimas 12 semanas. Línea base: La misma ventana de 12 semanas en cada año de 2015 a 2025.",
    "estado": "ok",
    "lectura": 14,
-   "media": 16.7273,
-   "desviacion": 8.5183,
-   "z": -0.32,
-   "valor": -0.159,
+   "media": 17.2727,
+   "desviacion": 9.6398,
+   "z": -0.34,
+   "valor": -0.168,
    "fecha_dato": "2026-11-24",
-   "detalle": "14 notas en 12 semanas; media histórica 16,7 (11 años)",
-   "detalle_lectura": "14 notas en 12 semanas; media histórica 16,7 (11 años)"
+   "detalle": "14 notas en 12 semanas; media histórica 17,3 (11 años)",
+   "detalle_lectura": "14 notas en 12 semanas; media histórica 17,3 (11 años)"
   },
   "resp_europa": {
    "etiqueta": "Gripe en Europa (ECDC)",
@@ -30,14 +30,14 @@
    "fuente": "ecdc_erviss",
    "regla": "Positividad de gripe en atención primaria centinela, UE/EEE, última semana publicada. Línea base: Misma semana epidemiológica (±2) en temporadas anteriores.",
    "estado": "ok",
-   "lectura": 6.2,
-   "media": 9.255,
-   "desviacion": 6.9538,
-   "z": -0.439,
-   "valor": -0.216,
-   "fecha_dato": "2026-11-15",
-   "detalle": "Positividad 6,2 % en 2026-S46; media de temporadas anteriores 9,3 %",
-   "detalle_lectura": "Positividad 6,2 % en 2026-S46; media de temporadas anteriores 9,3 %"
+   "lectura": 10.6,
+   "media": 12.49,
+   "desviacion": 9.4627,
+   "z": -0.2,
+   "valor": -0.1,
+   "fecha_dato": "2026-11-22",
+   "detalle": "Positividad 10,6 % en 2026-S47; media de temporadas anteriores 12,5 %",
+   "detalle_lectura": "Positividad 10,6 % en 2026-S47; media de temporadas anteriores 12,5 %"
   },
   "ili_eeuu": {
    "etiqueta": "Síndrome gripal en EE. UU. (CDC)",
@@ -60,14 +60,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de protesta en las noticias del mundo, últimas 4 semanas. Línea base: Las mismas 4 semanas en años anteriores (si hay al menos 3) o las 8 semanas previas.",
    "estado": "ok",
-   "lectura": 0.8045,
-   "media": 0.8437,
-   "desviacion": 0.1535,
-   "z": -0.255,
-   "valor": -0.127,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Protestas sobre el total de eventos: 0,80 % en las últimas 4 semanas; 0,84 % en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Protestas sobre el total de eventos: 0,80 % en las últimas 4 semanas; 0,84 % en las mismas 4 semanas de 5 años anteriores"
+   "lectura": 0.784,
+   "media": 0.8414,
+   "desviacion": 0.1453,
+   "z": -0.395,
+   "valor": -0.195,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Protestas sobre el total de eventos: 0,78 % en las últimas 4 semanas; 0,84 % en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Protestas sobre el total de eventos: 0,78 % en las últimas 4 semanas; 0,84 % en las mismas 4 semanas de 5 años anteriores"
   },
   "movilizacion_latam": {
    "etiqueta": "Movilización en Latinoamérica",
@@ -75,14 +75,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de protesta ocurridos en 20 países latinoamericanos, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 0.677,
-   "media": 1.0334,
-   "desviacion": 0.3169,
-   "z": -1.125,
-   "valor": -0.51,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Protestas sobre los eventos ocurridos en Latinoamérica: 0,68 % en las últimas 4 semanas; 1,03 % en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Protestas sobre los eventos ocurridos en Latinoamérica: 0,68 % en las últimas 4 semanas; 1,03 % en las mismas 4 semanas de 5 años anteriores"
+   "lectura": 0.6573,
+   "media": 1.0374,
+   "desviacion": 0.2919,
+   "z": -1.302,
+   "valor": -0.572,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Protestas sobre los eventos ocurridos en Latinoamérica: 0,66 % en las últimas 4 semanas; 1,04 % en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Protestas sobre los eventos ocurridos en Latinoamérica: 0,66 % en las últimas 4 semanas; 1,04 % en las mismas 4 semanas de 5 años anteriores"
   },
   "movilizacion_europa_oeste": {
    "etiqueta": "Movilización en Europa occidental",
@@ -90,14 +90,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de protesta ocurridos en 16 países de Europa occidental, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 1.3933,
-   "media": 1.1836,
-   "desviacion": 0.4121,
-   "z": 0.509,
-   "valor": 0.249,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Protestas sobre los eventos ocurridos en Europa occidental: 1,39 % en las últimas 4 semanas; 1,18 % en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Protestas sobre los eventos ocurridos en Europa occidental: 1,39 % en las últimas 4 semanas; 1,18 % en las mismas 4 semanas de 5 años anteriores"
+   "lectura": 1.3696,
+   "media": 1.1938,
+   "desviacion": 0.3832,
+   "z": 0.459,
+   "valor": 0.225,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Protestas sobre los eventos ocurridos en Europa occidental: 1,37 % en las últimas 4 semanas; 1,19 % en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Protestas sobre los eventos ocurridos en Europa occidental: 1,37 % en las últimas 4 semanas; 1,19 % en las mismas 4 semanas de 5 años anteriores"
   },
   "movilizacion_europa_este": {
    "etiqueta": "Movilización en Europa del Este",
@@ -105,14 +105,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de protesta ocurridos en 21 países de Europa del Este, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 0.8962,
-   "media": 0.7262,
-   "desviacion": 0.1136,
-   "z": 1.496,
-   "valor": 0.634,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Protestas sobre los eventos ocurridos en Europa del Este: 0,90 % en las últimas 4 semanas; 0,73 % en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Protestas sobre los eventos ocurridos en Europa del Este: 0,90 % en las últimas 4 semanas; 0,73 % en las mismas 4 semanas de 5 años anteriores"
+   "lectura": 0.8341,
+   "media": 0.696,
+   "desviacion": 0.1003,
+   "z": 1.377,
+   "valor": 0.597,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Protestas sobre los eventos ocurridos en Europa del Este: 0,83 % en las últimas 4 semanas; 0,70 % en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Protestas sobre los eventos ocurridos en Europa del Este: 0,83 % en las últimas 4 semanas; 0,70 % en las mismas 4 semanas de 5 años anteriores"
   },
   "conflicto_global": {
    "etiqueta": "Conflicto armado mundial",
@@ -120,14 +120,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de conflicto armado en las noticias del mundo, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 7.0109,
-   "media": 8.3411,
-   "desviacion": 1.0774,
-   "z": -1.235,
-   "valor": -0.549,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Agresiones, combates y violencia masiva sobre el total de eventos: 7,01 % en las últimas 4 semanas; 8,34 % en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Agresiones, combates y violencia masiva sobre el total de eventos: 7,01 % en las últimas 4 semanas; 8,34 % en las mismas 4 semanas de 5 años anteriores"
+   "lectura": 7.0625,
+   "media": 8.2844,
+   "desviacion": 1.0246,
+   "z": -1.193,
+   "valor": -0.534,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Agresiones, combates y violencia masiva sobre el total de eventos: 7,06 % en las últimas 4 semanas; 8,28 % en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Agresiones, combates y violencia masiva sobre el total de eventos: 7,06 % en las últimas 4 semanas; 8,28 % en las mismas 4 semanas de 5 años anteriores"
   },
   "eeuu_iran": {
    "etiqueta": "Conflicto EE. UU.-Irán",
@@ -135,14 +135,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos entre países que son conflicto material entre EE. UU. e Irán, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 0.4169,
-   "media": 0.1049,
+   "lectura": 0.4074,
+   "media": 0.1037,
    "desviacion": 0.05,
-   "z": 6.239,
-   "valor": 0.996,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Conflicto material entre EE. UU. e Irán sobre los eventos entre países: 0,42 % en las últimas 4 semanas; 0,10 % en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Conflicto material entre EE. UU. e Irán sobre los eventos entre países: 0,42 % en las últimas 4 semanas; 0,10 % en las mismas 4 semanas de 5 años anteriores"
+   "z": 6.075,
+   "valor": 0.995,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Conflicto material entre EE. UU. e Irán sobre los eventos entre países: 0,41 % en las últimas 4 semanas; 0,10 % en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Conflicto material entre EE. UU. e Irán sobre los eventos entre países: 0,41 % en las últimas 4 semanas; 0,10 % en las mismas 4 semanas de 5 años anteriores"
   },
   "cooperacion_global": {
    "etiqueta": "Cooperación entre países",
@@ -150,14 +150,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos entre países que son cooperación verbal o material, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 76.8236,
-   "media": 74.2246,
-   "desviacion": 3.7112,
-   "z": 0.7,
-   "valor": 0.337,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Cooperación sobre el total de eventos entre países: 76,82 % en las últimas 4 semanas; 74,22 % en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Cooperación sobre el total de eventos entre países: 76,82 % en las últimas 4 semanas; 74,22 % en las mismas 4 semanas de 5 años anteriores"
+   "lectura": 76.4713,
+   "media": 74.3545,
+   "desviacion": 3.7177,
+   "z": 0.569,
+   "valor": 0.277,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Cooperación sobre el total de eventos entre países: 76,47 % en las últimas 4 semanas; 74,35 % en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Cooperación sobre el total de eventos entre países: 76,47 % en las últimas 4 semanas; 74,35 % en las mismas 4 semanas de 5 años anteriores"
   },
   "goldstein_otros": {
    "etiqueta": "Clima entre países, resto de medios",
@@ -165,14 +165,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Promedio de la escala de Goldstein de los eventos entre países en el resto de medios, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 1.0526,
-   "media": 0.8141,
-   "desviacion": 0.4183,
-   "z": 0.57,
-   "valor": 0.278,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Promedio de Goldstein: +1,05 en las últimas 4 semanas; +0,81 en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Promedio de Goldstein: +1,05 en las últimas 4 semanas; +0,81 en las mismas 4 semanas de 5 años anteriores"
+   "lectura": 1.027,
+   "media": 0.84,
+   "desviacion": 0.3946,
+   "z": 0.474,
+   "valor": 0.233,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Promedio de Goldstein: +1,03 en las últimas 4 semanas; +0,84 en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Promedio de Goldstein: +1,03 en las últimas 4 semanas; +0,84 en las mismas 4 semanas de 5 años anteriores"
   },
   "goldstein_rusos": {
    "etiqueta": "Clima entre países, medios rusos",
@@ -180,14 +180,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Igual, solo con noticias de dominios rusos (.ru, RT, Sputnik, TASS). Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 0.6039,
-   "media": 0.3101,
-   "desviacion": 0.2847,
-   "z": 1.032,
-   "valor": 0.475,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Promedio de Goldstein: +0,60 en las últimas 4 semanas; +0,31 en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Promedio de Goldstein: +0,60 en las últimas 4 semanas; +0,31 en las mismas 4 semanas de 5 años anteriores"
+   "lectura": 0.5948,
+   "media": 0.3541,
+   "desviacion": 0.1902,
+   "z": 1.266,
+   "valor": 0.56,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Promedio de Goldstein: +0,59 en las últimas 4 semanas; +0,35 en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Promedio de Goldstein: +0,59 en las últimas 4 semanas; +0,35 en las mismas 4 semanas de 5 años anteriores"
   },
   "goldstein_chinos": {
    "etiqueta": "Clima entre países, medios chinos",
@@ -195,14 +195,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Igual, solo con noticias de dominios chinos (.cn, Xinhua, CGTN, Global Times, China Daily). Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 2.2034,
-   "media": 1.7992,
-   "desviacion": 0.8007,
-   "z": 0.505,
-   "valor": 0.247,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Promedio de Goldstein: +2,20 en las últimas 4 semanas; +1,80 en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Promedio de Goldstein: +2,20 en las últimas 4 semanas; +1,80 en las mismas 4 semanas de 5 años anteriores"
+   "lectura": 2.3174,
+   "media": 1.8068,
+   "desviacion": 0.808,
+   "z": 0.632,
+   "valor": 0.306,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Promedio de Goldstein: +2,32 en las últimas 4 semanas; +1,81 en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Promedio de Goldstein: +2,32 en las últimas 4 semanas; +1,81 en las mismas 4 semanas de 5 años anteriores"
   },
   "conflicto_rusos": {
    "etiqueta": "Conflicto armado según medios rusos",
@@ -210,14 +210,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de conflicto armado en noticias de dominios rusos. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 8.8456,
-   "media": 10.2331,
-   "desviacion": 2.1119,
-   "z": -0.657,
-   "valor": -0.317,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Conflicto armado sobre el total de eventos: 8,85 % en las últimas 4 semanas; 10,23 % en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Conflicto armado sobre el total de eventos: 8,85 % en las últimas 4 semanas; 10,23 % en las mismas 4 semanas de 5 años anteriores"
+   "lectura": 9.0315,
+   "media": 10.1762,
+   "desviacion": 2.1894,
+   "z": -0.523,
+   "valor": -0.256,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Conflicto armado sobre el total de eventos: 9,03 % en las últimas 4 semanas; 10,18 % en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Conflicto armado sobre el total de eventos: 9,03 % en las últimas 4 semanas; 10,18 % en las mismas 4 semanas de 5 años anteriores"
   },
   "conflicto_chinos": {
    "etiqueta": "Conflicto armado según medios chinos",
@@ -225,14 +225,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de conflicto armado en noticias de dominios chinos. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 3.9512,
-   "media": 8.1066,
-   "desviacion": 3.2134,
-   "z": -1.293,
-   "valor": -0.569,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Conflicto armado sobre el total de eventos: 3,95 % en las últimas 4 semanas; 8,11 % en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Conflicto armado sobre el total de eventos: 3,95 % en las últimas 4 semanas; 8,11 % en las mismas 4 semanas de 5 años anteriores"
+   "lectura": 3.8594,
+   "media": 7.9089,
+   "desviacion": 2.4478,
+   "z": -1.654,
+   "valor": -0.679,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Conflicto armado sobre el total de eventos: 3,86 % en las últimas 4 semanas; 7,91 % en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Conflicto armado sobre el total de eventos: 3,86 % en las últimas 4 semanas; 7,91 % en las mismas 4 semanas de 5 años anteriores"
   },
   "conflicto_otros": {
    "etiqueta": "Conflicto armado según el resto de medios",
@@ -240,14 +240,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de conflicto armado en noticias del resto de dominios. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 6.9655,
-   "media": 8.2951,
-   "desviacion": 1.0648,
-   "z": -1.249,
-   "valor": -0.554,
-   "fecha_dato": "2026-11-24",
-   "detalle": "Conflicto armado sobre el total de eventos: 6,97 % en las últimas 4 semanas; 8,30 % en las mismas 4 semanas de 5 años anteriores",
-   "detalle_lectura": "Conflicto armado sobre el total de eventos: 6,97 % en las últimas 4 semanas; 8,30 % en las mismas 4 semanas de 5 años anteriores"
+   "lectura": 7.0135,
+   "media": 8.239,
+   "desviacion": 1.0097,
+   "z": -1.214,
+   "valor": -0.542,
+   "fecha_dato": "2026-11-26",
+   "detalle": "Conflicto armado sobre el total de eventos: 7,01 % en las últimas 4 semanas; 8,24 % en las mismas 4 semanas de 5 años anteriores",
+   "detalle_lectura": "Conflicto armado sobre el total de eventos: 7,01 % en las últimas 4 semanas; 8,24 % en las mismas 4 semanas de 5 años anteriores"
   },
   "alimentos_fao": {
    "etiqueta": "Precio de los alimentos (FAO)",
@@ -315,7 +315,7 @@
  },
  "motores": {
   "brotes": {
-   "valor": -0.057,
+   "valor": -0.021,
    "componentes": [
     "brotes_oms",
     "resp_europa",
@@ -341,7 +341,7 @@
    }
   },
   "prot": {
-   "valor": -0.127,
+   "valor": -0.195,
    "componentes": [
     "movilizacion_global",
     "protestas_acled"
@@ -357,11 +357,11 @@
     "predictor": "Movilización social mundial del año anterior",
     "estado": "historial_insuficiente",
     "n": 4,
-    "mensaje": "La historia de GDELT ya cubre desde el 10 abr 2021. Cada ejecución añade unos 150 días hacia atrás: llegará a 2015 en unas 15 ejecuciones, cerca de 30 días. Cuando cubra 10 años completos, este motor se pondrá a prueba."
+    "mensaje": "La historia de GDELT ya cubre desde el 11 nov 2020. Cada ejecución añade unos 150 días hacia atrás: llegará a 2015 en unas 14 ejecuciones, cerca de 28 días. Cuando cubra 10 años completos, este motor se pondrá a prueba."
    }
   },
   "conflicto": {
-   "valor": -0.549,
+   "valor": -0.534,
    "componentes": [
     "conflicto_global",
     "conflicto_acled"
@@ -377,11 +377,11 @@
     "predictor": "Conflicto armado mundial del año anterior",
     "estado": "historial_insuficiente",
     "n": 4,
-    "mensaje": "La historia de GDELT ya cubre desde el 10 abr 2021. Cada ejecución añade unos 150 días hacia atrás: llegará a 2015 en unas 15 ejecuciones, cerca de 30 días. Cuando cubra 10 años completos, este motor se pondrá a prueba."
+    "mensaje": "La historia de GDELT ya cubre desde el 11 nov 2020. Cada ejecución añade unos 150 días hacia atrás: llegará a 2015 en unas 14 ejecuciones, cerca de 28 días. Cuando cubra 10 años completos, este motor se pondrá a prueba."
    }
   },
   "cooperacion": {
-   "valor": 0.337,
+   "valor": 0.277,
    "componentes": [
     "cooperacion_global"
    ],
@@ -396,7 +396,7 @@
     "predictor": "Cooperación entre países del año anterior",
     "estado": "historial_insuficiente",
     "n": 4,
-    "mensaje": "La historia de GDELT ya cubre desde el 10 abr 2021. Cada ejecución añade unos 150 días hacia atrás: llegará a 2015 en unas 15 ejecuciones, cerca de 30 días. Cuando cubra 10 años completos, este motor se pondrá a prueba."
+    "mensaje": "La historia de GDELT ya cubre desde el 11 nov 2020. Cada ejecución añade unos 150 días hacia atrás: llegará a 2015 en unas 14 ejecuciones, cerca de 28 días. Cuando cubra 10 años completos, este motor se pondrá a prueba."
    }
   },
   "alimentos": {
@@ -559,57 +559,57 @@
    "escape": 0.3856
   },
   "hoy": {
-   "p_anuncio": 0.9778,
-   "demora_semanas": 2.759,
-   "escape": 0.3686
+   "p_anuncio": 0.9756,
+   "demora_semanas": 2.7725,
+   "escape": 0.37
   },
   "parametros_hoy": {
-   "c": 2.888,
-   "pi": 0.294,
+   "c": 2.83,
+   "pi": 0.307,
    "b": 5,
-   "a": 2.367,
-   "g": 5.532,
+   "a": 2.297,
+   "g": 5.433,
    "s": 0.441
   },
   "entradas": [
    {
     "parametro": "pi",
     "motor": "conflicto",
-    "valor": -0.549,
+    "valor": -0.534,
     "k": 0.6,
-    "factor": 0.719,
+    "factor": 0.726,
     "efecto": "Más conflicto, más probabilidad de sanciones y cierres de fronteras"
    },
    {
     "parametro": "pi",
     "motor": "cooperacion",
-    "valor": 0.337,
+    "valor": 0.277,
     "k": -0.6,
-    "factor": 0.817,
+    "factor": 0.847,
     "efecto": "Más cooperación, menos sanciones"
    },
    {
     "parametro": "a",
     "motor": "cooperacion",
-    "valor": 0.337,
+    "valor": 0.277,
     "k": 0.5,
-    "factor": 1.184,
+    "factor": 1.149,
     "efecto": "Más cooperación, más apoyo al país que anuncia"
    },
    {
     "parametro": "g",
     "motor": "cooperacion",
-    "valor": 0.337,
+    "valor": 0.277,
     "k": 0.3,
-    "factor": 1.106,
+    "factor": 1.087,
     "efecto": "Más cooperación, más costo reputacional por ocultar"
    },
    {
     "parametro": "c",
     "motor": "prot",
-    "valor": -0.127,
+    "valor": -0.195,
     "k": 0.3,
-    "factor": 0.963,
+    "factor": 0.943,
     "efecto": "Más movilización, más costo político interno de anunciar"
    },
    {
@@ -621,7 +621,7 @@
     "efecto": "Más libertad de prensa, más fácil que se descubra un ocultamiento"
    }
   ],
-  "multiplicador": 0.956,
+  "multiplicador": 0.9597,
   "en_pronostico": false,
   "validacion": {
    "estado": "historial_insuficiente",
@@ -1208,6 +1208,11 @@
    "fecha": "2026-11-25",
    "anio_50": 2041,
    "p_2027_2036": 0.3736
+  },
+  {
+   "fecha": "2026-11-27",
+   "anio_50": 2041,
+   "p_2027_2036": 0.3736
   }
  ],
  "series": {
@@ -1271,6 +1276,10 @@
    [
     "2026-11-25",
     -0.159
+   ],
+   [
+    "2026-11-27",
+    -0.168
    ]
   ],
   "resp_europa": [
@@ -1333,6 +1342,10 @@
    [
     "2026-11-25",
     -0.216
+   ],
+   [
+    "2026-11-27",
+    -0.1
    ]
   ],
   "ili_eeuu": [
@@ -1395,6 +1408,10 @@
    [
     "2026-11-25",
     0.205
+   ],
+   [
+    "2026-11-27",
+    0.205
    ]
   ],
   "movilizacion_global": [
@@ -1453,6 +1470,10 @@
    [
     "2026-11-25",
     -0.127
+   ],
+   [
+    "2026-11-27",
+    -0.195
    ]
   ],
   "eeuu_iran": [
@@ -1507,6 +1528,10 @@
    [
     "2026-11-25",
     0.996
+   ],
+   [
+    "2026-11-27",
+    0.995
    ]
   ],
   "cooperacion_global": [
@@ -1561,6 +1586,10 @@
    [
     "2026-11-25",
     0.337
+   ],
+   [
+    "2026-11-27",
+    0.277
    ]
   ],
   "movilizacion_latam": [
@@ -1611,6 +1640,10 @@
    [
     "2026-11-25",
     -0.51
+   ],
+   [
+    "2026-11-27",
+    -0.572
    ]
   ],
   "movilizacion_europa_oeste": [
@@ -1661,6 +1694,10 @@
    [
     "2026-11-25",
     0.249
+   ],
+   [
+    "2026-11-27",
+    0.225
    ]
   ],
   "movilizacion_europa_este": [
@@ -1711,6 +1748,10 @@
    [
     "2026-11-25",
     0.634
+   ],
+   [
+    "2026-11-27",
+    0.597
    ]
   ],
   "conflicto_global": [
@@ -1761,6 +1802,10 @@
    [
     "2026-11-25",
     -0.549
+   ],
+   [
+    "2026-11-27",
+    -0.534
    ]
   ],
   "goldstein_otros": [
@@ -1811,6 +1856,10 @@
    [
     "2026-11-25",
     0.278
+   ],
+   [
+    "2026-11-27",
+    0.233
    ]
   ],
   "goldstein_rusos": [
@@ -1861,6 +1910,10 @@
    [
     "2026-11-25",
     0.475
+   ],
+   [
+    "2026-11-27",
+    0.56
    ]
   ],
   "goldstein_chinos": [
@@ -1911,6 +1964,10 @@
    [
     "2026-11-25",
     0.247
+   ],
+   [
+    "2026-11-27",
+    0.306
    ]
   ],
   "conflicto_rusos": [
@@ -1961,6 +2018,10 @@
    [
     "2026-11-25",
     -0.317
+   ],
+   [
+    "2026-11-27",
+    -0.256
    ]
   ],
   "conflicto_chinos": [
@@ -2011,6 +2072,10 @@
    [
     "2026-11-25",
     -0.569
+   ],
+   [
+    "2026-11-27",
+    -0.679
    ]
   ],
   "conflicto_otros": [
@@ -2061,6 +2126,10 @@
    [
     "2026-11-25",
     -0.554
+   ],
+   [
+    "2026-11-27",
+    -0.542
    ]
   ],
   "alimentos_fao": [
@@ -2110,6 +2179,10 @@
    ],
    [
     "2026-11-25",
+    0.578
+   ],
+   [
+    "2026-11-27",
     0.578
    ]
   ],
@@ -2161,6 +2234,10 @@
    [
     "2026-11-25",
     0.317
+   ],
+   [
+    "2026-11-27",
+    0.317
    ]
   ],
   "prensa_rsf": [
@@ -2210,6 +2287,10 @@
    ],
    [
     "2026-11-25",
+    -0.415
+   ],
+   [
+    "2026-11-27",
     -0.415
    ]
   ]
