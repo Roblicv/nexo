@@ -1,6 +1,6 @@
 {
  "version_reglas": 5,
- "generado": "2026-12-23T13:24:26+00:00",
+ "generado": "2026-12-25T13:22:06+00:00",
  "reglas": {
   "tendencia": 0.015,
   "justificacion_tendencia": "Un tercio del ~5 % anual de aumento de derrames zoonóticos de alto impacto (Meadows y colegas, BMJ Global Health, 2023).",
@@ -16,13 +16,13 @@
    "regla": "Notas de Disease Outbreak News publicadas en las últimas 12 semanas. Línea base: La misma ventana de 12 semanas en cada año de 2015 a 2025.",
    "estado": "ok",
    "lectura": 20,
-   "media": 18.4545,
-   "desviacion": 8.897,
-   "z": 0.174,
-   "valor": 0.087,
+   "media": 18.0,
+   "desviacion": 8.8008,
+   "z": 0.227,
+   "valor": 0.113,
    "fecha_dato": "2026-12-20",
-   "detalle": "20 notas en 12 semanas; media histórica 18,5 (11 años)",
-   "detalle_lectura": "20 notas en 12 semanas; media histórica 18,5 (11 años)"
+   "detalle": "20 notas en 12 semanas; media histórica 18,0 (11 años)",
+   "detalle_lectura": "20 notas en 12 semanas; media histórica 18,0 (11 años)"
   },
   "resp_europa": {
    "etiqueta": "Gripe en Europa (ECDC)",
@@ -30,14 +30,14 @@
    "fuente": "ecdc_erviss",
    "regla": "Positividad de gripe en atención primaria centinela, UE/EEE, última semana publicada. Línea base: Misma semana epidemiológica (±2) en temporadas anteriores.",
    "estado": "ok",
-   "lectura": 17.3,
-   "media": 27.175,
-   "desviacion": 12.7069,
-   "z": -0.777,
-   "valor": -0.37,
-   "fecha_dato": "2026-12-13",
-   "detalle": "Positividad 17,3 % en 2026-S50; media de temporadas anteriores 27,2 %",
-   "detalle_lectura": "Positividad 17,3 % en 2026-S50; media de temporadas anteriores 27,2 %"
+   "lectura": 25.7,
+   "media": 30.4947,
+   "desviacion": 10.8621,
+   "z": -0.441,
+   "valor": -0.217,
+   "fecha_dato": "2026-12-20",
+   "detalle": "Positividad 25,7 % en 2026-S51; media de temporadas anteriores 30,5 %",
+   "detalle_lectura": "Positividad 25,7 % en 2026-S51; media de temporadas anteriores 30,5 %"
   },
   "ili_eeuu": {
    "etiqueta": "Síndrome gripal en EE. UU. (CDC)",
@@ -60,14 +60,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de protesta en las noticias del mundo, últimas 4 semanas. Línea base: Las mismas 4 semanas en años anteriores (si hay al menos 3) o las 8 semanas previas.",
    "estado": "ok",
-   "lectura": 0.7046,
-   "media": 0.9064,
-   "desviacion": 0.1717,
-   "z": -1.175,
-   "valor": -0.528,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Protestas sobre el total de eventos: 0,70 % en las últimas 4 semanas; 0,91 % en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Protestas sobre el total de eventos: 0,70 % en las últimas 4 semanas; 0,91 % en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 0.718,
+   "media": 0.9016,
+   "desviacion": 0.1583,
+   "z": -1.16,
+   "valor": -0.523,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Protestas sobre el total de eventos: 0,72 % en las últimas 4 semanas; 0,90 % en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Protestas sobre el total de eventos: 0,72 % en las últimas 4 semanas; 0,90 % en las mismas 4 semanas de 11 años anteriores"
   },
   "movilizacion_latam": {
    "etiqueta": "Movilización en Latinoamérica",
@@ -75,14 +75,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de protesta ocurridos en 20 países latinoamericanos, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 0.5322,
-   "media": 1.1567,
-   "desviacion": 0.4259,
-   "z": -1.466,
-   "valor": -0.625,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Protestas sobre los eventos ocurridos en Latinoamérica: 0,53 % en las últimas 4 semanas; 1,16 % en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Protestas sobre los eventos ocurridos en Latinoamérica: 0,53 % en las últimas 4 semanas; 1,16 % en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 0.5836,
+   "media": 1.1406,
+   "desviacion": 0.3651,
+   "z": -1.526,
+   "valor": -0.643,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Protestas sobre los eventos ocurridos en Latinoamérica: 0,58 % en las últimas 4 semanas; 1,14 % en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Protestas sobre los eventos ocurridos en Latinoamérica: 0,58 % en las últimas 4 semanas; 1,14 % en las mismas 4 semanas de 11 años anteriores"
   },
   "movilizacion_europa_oeste": {
    "etiqueta": "Movilización en Europa occidental",
@@ -90,14 +90,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de protesta ocurridos en 16 países de Europa occidental, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 0.7532,
-   "media": 0.9858,
-   "desviacion": 0.2672,
-   "z": -0.87,
-   "valor": -0.41,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Protestas sobre los eventos ocurridos en Europa occidental: 0,75 % en las últimas 4 semanas; 0,99 % en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Protestas sobre los eventos ocurridos en Europa occidental: 0,75 % en las últimas 4 semanas; 0,99 % en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 0.7468,
+   "media": 0.9632,
+   "desviacion": 0.2518,
+   "z": -0.859,
+   "valor": -0.405,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Protestas sobre los eventos ocurridos en Europa occidental: 0,75 % en las últimas 4 semanas; 0,96 % en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Protestas sobre los eventos ocurridos en Europa occidental: 0,75 % en las últimas 4 semanas; 0,96 % en las mismas 4 semanas de 11 años anteriores"
   },
   "movilizacion_europa_este": {
    "etiqueta": "Movilización en Europa del Este",
@@ -105,14 +105,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de protesta ocurridos en 21 países de Europa del Este, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 0.7323,
-   "media": 1.0898,
-   "desviacion": 0.3114,
-   "z": -1.148,
-   "valor": -0.518,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Protestas sobre los eventos ocurridos en Europa del Este: 0,73 % en las últimas 4 semanas; 1,09 % en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Protestas sobre los eventos ocurridos en Europa del Este: 0,73 % en las últimas 4 semanas; 1,09 % en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 0.7576,
+   "media": 1.1063,
+   "desviacion": 0.3143,
+   "z": -1.11,
+   "valor": -0.504,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Protestas sobre los eventos ocurridos en Europa del Este: 0,76 % en las últimas 4 semanas; 1,11 % en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Protestas sobre los eventos ocurridos en Europa del Este: 0,76 % en las últimas 4 semanas; 1,11 % en las mismas 4 semanas de 11 años anteriores"
   },
   "conflicto_global": {
    "etiqueta": "Conflicto armado mundial",
@@ -120,14 +120,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de conflicto armado en las noticias del mundo, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 7.3586,
-   "media": 8.0389,
-   "desviacion": 0.9719,
-   "z": -0.7,
-   "valor": -0.336,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Agresiones, combates y violencia masiva sobre el total de eventos: 7,36 % en las últimas 4 semanas; 8,04 % en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Agresiones, combates y violencia masiva sobre el total de eventos: 7,36 % en las últimas 4 semanas; 8,04 % en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 7.3826,
+   "media": 8.0384,
+   "desviacion": 0.9479,
+   "z": -0.692,
+   "valor": -0.333,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Agresiones, combates y violencia masiva sobre el total de eventos: 7,38 % en las últimas 4 semanas; 8,04 % en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Agresiones, combates y violencia masiva sobre el total de eventos: 7,38 % en las últimas 4 semanas; 8,04 % en las mismas 4 semanas de 11 años anteriores"
   },
   "eeuu_iran": {
    "etiqueta": "Conflicto EE. UU.-Irán",
@@ -135,14 +135,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos entre países que son conflicto material entre EE. UU. e Irán, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 0.2839,
-   "media": 0.1226,
-   "desviacion": 0.0812,
-   "z": 1.987,
-   "valor": 0.759,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Conflicto material entre EE. UU. e Irán sobre los eventos entre países: 0,28 % en las últimas 4 semanas; 0,12 % en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Conflicto material entre EE. UU. e Irán sobre los eventos entre países: 0,28 % en las últimas 4 semanas; 0,12 % en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 0.3191,
+   "media": 0.1229,
+   "desviacion": 0.0863,
+   "z": 2.274,
+   "valor": 0.813,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Conflicto material entre EE. UU. e Irán sobre los eventos entre países: 0,32 % en las últimas 4 semanas; 0,12 % en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Conflicto material entre EE. UU. e Irán sobre los eventos entre países: 0,32 % en las últimas 4 semanas; 0,12 % en las mismas 4 semanas de 11 años anteriores"
   },
   "cooperacion_global": {
    "etiqueta": "Cooperación entre países",
@@ -150,14 +150,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos entre países que son cooperación verbal o material, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 74.9715,
-   "media": 75.1014,
-   "desviacion": 3.7551,
-   "z": -0.035,
-   "valor": -0.017,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Cooperación sobre el total de eventos entre países: 74,97 % en las últimas 4 semanas; 75,10 % en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Cooperación sobre el total de eventos entre países: 74,97 % en las últimas 4 semanas; 75,10 % en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 74.9168,
+   "media": 75.0118,
+   "desviacion": 3.7506,
+   "z": -0.025,
+   "valor": -0.013,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Cooperación sobre el total de eventos entre países: 74,92 % en las últimas 4 semanas; 75,01 % en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Cooperación sobre el total de eventos entre países: 74,92 % en las últimas 4 semanas; 75,01 % en las mismas 4 semanas de 11 años anteriores"
   },
   "goldstein_otros": {
    "etiqueta": "Clima entre países, resto de medios",
@@ -165,14 +165,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Promedio de la escala de Goldstein de los eventos entre países en el resto de medios, últimas 4 semanas. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 0.9539,
-   "media": 0.9577,
-   "desviacion": 0.237,
-   "z": -0.016,
-   "valor": -0.008,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Promedio de Goldstein: +0,95 en las últimas 4 semanas; +0,96 en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Promedio de Goldstein: +0,95 en las últimas 4 semanas; +0,96 en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 0.9548,
+   "media": 0.9421,
+   "desviacion": 0.2236,
+   "z": 0.057,
+   "valor": 0.028,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Promedio de Goldstein: +0,95 en las últimas 4 semanas; +0,94 en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Promedio de Goldstein: +0,95 en las últimas 4 semanas; +0,94 en las mismas 4 semanas de 11 años anteriores"
   },
   "goldstein_rusos": {
    "etiqueta": "Clima entre países, medios rusos",
@@ -180,14 +180,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Igual, solo con noticias de dominios rusos (.ru, RT, Sputnik, TASS). Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 0.409,
-   "media": 0.7301,
-   "desviacion": 0.4899,
-   "z": -0.655,
-   "valor": -0.316,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Promedio de Goldstein: +0,41 en las últimas 4 semanas; +0,73 en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Promedio de Goldstein: +0,41 en las últimas 4 semanas; +0,73 en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 0.422,
+   "media": 0.7149,
+   "desviacion": 0.5115,
+   "z": -0.573,
+   "valor": -0.279,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Promedio de Goldstein: +0,42 en las últimas 4 semanas; +0,71 en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Promedio de Goldstein: +0,42 en las últimas 4 semanas; +0,71 en las mismas 4 semanas de 11 años anteriores"
   },
   "goldstein_chinos": {
    "etiqueta": "Clima entre países, medios chinos",
@@ -195,14 +195,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Igual, solo con noticias de dominios chinos (.cn, Xinhua, CGTN, Global Times, China Daily). Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 2.2327,
-   "media": 1.896,
-   "desviacion": 0.491,
-   "z": 0.686,
-   "valor": 0.33,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Promedio de Goldstein: +2,23 en las últimas 4 semanas; +1,90 en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Promedio de Goldstein: +2,23 en las últimas 4 semanas; +1,90 en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 2.204,
+   "media": 1.8396,
+   "desviacion": 0.503,
+   "z": 0.725,
+   "valor": 0.347,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Promedio de Goldstein: +2,20 en las últimas 4 semanas; +1,84 en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Promedio de Goldstein: +2,20 en las últimas 4 semanas; +1,84 en las mismas 4 semanas de 11 años anteriores"
   },
   "conflicto_rusos": {
    "etiqueta": "Conflicto armado según medios rusos",
@@ -210,14 +210,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de conflicto armado en noticias de dominios rusos. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 8.8852,
-   "media": 8.3835,
-   "desviacion": 2.1447,
-   "z": 0.234,
-   "valor": 0.116,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Conflicto armado sobre el total de eventos: 8,89 % en las últimas 4 semanas; 8,38 % en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Conflicto armado sobre el total de eventos: 8,89 % en las últimas 4 semanas; 8,38 % en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 8.8376,
+   "media": 8.3107,
+   "desviacion": 2.0037,
+   "z": 0.263,
+   "valor": 0.131,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Conflicto armado sobre el total de eventos: 8,84 % en las últimas 4 semanas; 8,31 % en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Conflicto armado sobre el total de eventos: 8,84 % en las últimas 4 semanas; 8,31 % en las mismas 4 semanas de 11 años anteriores"
   },
   "conflicto_chinos": {
    "etiqueta": "Conflicto armado según medios chinos",
@@ -225,14 +225,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de conflicto armado en noticias de dominios chinos. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 7.1504,
-   "media": 6.9805,
-   "desviacion": 2.4867,
-   "z": 0.068,
-   "valor": 0.034,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Conflicto armado sobre el total de eventos: 7,15 % en las últimas 4 semanas; 6,98 % en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Conflicto armado sobre el total de eventos: 7,15 % en las últimas 4 semanas; 6,98 % en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 7.5682,
+   "media": 6.7833,
+   "desviacion": 2.351,
+   "z": 0.334,
+   "valor": 0.165,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Conflicto armado sobre el total de eventos: 7,57 % en las últimas 4 semanas; 6,78 % en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Conflicto armado sobre el total de eventos: 7,57 % en las últimas 4 semanas; 6,78 % en las mismas 4 semanas de 11 años anteriores"
   },
   "conflicto_otros": {
    "etiqueta": "Conflicto armado según el resto de medios",
@@ -240,14 +240,14 @@
    "fuente": "gdelt_eventos",
    "regla": "Porcentaje de eventos de conflicto armado en noticias del resto de dominios. Línea base: Igual que la mundial.",
    "estado": "ok",
-   "lectura": 7.3104,
-   "media": 8.0347,
-   "desviacion": 0.9545,
-   "z": -0.759,
-   "valor": -0.362,
-   "fecha_dato": "2026-12-22",
-   "detalle": "Conflicto armado sobre el total de eventos: 7,31 % en las últimas 4 semanas; 8,03 % en las mismas 4 semanas de 11 años anteriores",
-   "detalle_lectura": "Conflicto armado sobre el total de eventos: 7,31 % en las últimas 4 semanas; 8,03 % en las mismas 4 semanas de 11 años anteriores"
+   "lectura": 7.3332,
+   "media": 8.0379,
+   "desviacion": 0.9328,
+   "z": -0.755,
+   "valor": -0.361,
+   "fecha_dato": "2026-12-24",
+   "detalle": "Conflicto armado sobre el total de eventos: 7,33 % en las últimas 4 semanas; 8,04 % en las mismas 4 semanas de 11 años anteriores",
+   "detalle_lectura": "Conflicto armado sobre el total de eventos: 7,33 % en las últimas 4 semanas; 8,04 % en las mismas 4 semanas de 11 años anteriores"
   },
   "alimentos_fao": {
    "etiqueta": "Precio de los alimentos (FAO)",
@@ -315,7 +315,7 @@
  },
  "motores": {
   "brotes": {
-   "valor": -0.079,
+   "valor": -0.02,
    "componentes": [
     "brotes_oms",
     "resp_europa",
@@ -341,7 +341,7 @@
    }
   },
   "prot": {
-   "valor": -0.528,
+   "valor": -0.523,
    "componentes": [
     "movilizacion_global",
     "protestas_acled"
@@ -355,13 +355,16 @@
    "e": 0.0,
    "validacion": {
     "predictor": "Movilización social mundial del año anterior",
-    "estado": "historial_insuficiente",
-    "n": 9,
-    "mensaje": "La historia de GDELT ya cubre desde el 11 jul 2015. Cada ejecución añade unos 150 días hacia atrás: llegará a 2015 en unas 1 ejecuciones, cerca de 2 días. Cuando cubra 10 años completos, este motor se pondrá a prueba."
+    "estado": "no_mejora",
+    "n": 5,
+    "brier_base": 0.2918,
+    "brier_con_variable": 0.301,
+    "elasticidad": 0.0,
+    "mensaje": "La variable no mejora los aciertos: su peso queda en 0."
    }
   },
   "conflicto": {
-   "valor": -0.336,
+   "valor": -0.333,
    "componentes": [
     "conflicto_global",
     "conflicto_acled"
@@ -375,13 +378,16 @@
    "e": 0.0,
    "validacion": {
     "predictor": "Conflicto armado mundial del año anterior",
-    "estado": "historial_insuficiente",
-    "n": 9,
-    "mensaje": "La historia de GDELT ya cubre desde el 11 jul 2015. Cada ejecución añade unos 150 días hacia atrás: llegará a 2015 en unas 1 ejecuciones, cerca de 2 días. Cuando cubra 10 años completos, este motor se pondrá a prueba."
+    "estado": "no_mejora",
+    "n": 5,
+    "brier_base": 0.2918,
+    "brier_con_variable": 0.3533,
+    "elasticidad": 0.0,
+    "mensaje": "La variable no mejora los aciertos: su peso queda en 0."
    }
   },
   "cooperacion": {
-   "valor": -0.017,
+   "valor": -0.013,
    "componentes": [
     "cooperacion_global"
    ],
@@ -390,13 +396,16 @@
    ],
    "e_previa": -0.1,
    "pendiente": null,
-   "en_pronostico": false,
-   "e": 0.0,
+   "en_pronostico": true,
+   "e": 1.0,
    "validacion": {
     "predictor": "Cooperación entre países del año anterior",
-    "estado": "historial_insuficiente",
-    "n": 9,
-    "mensaje": "La historia de GDELT ya cubre desde el 11 jul 2015. Cada ejecución añade unos 150 días hacia atrás: llegará a 2015 en unas 1 ejecuciones, cerca de 2 días. Cuando cubra 10 años completos, este motor se pondrá a prueba."
+    "estado": "validada",
+    "n": 5,
+    "brier_base": 0.2918,
+    "brier_con_variable": 0.18,
+    "elasticidad": 1.0,
+    "mensaje": "La variable mejora los aciertos y entra al pronóstico."
    }
   },
   "alimentos": {
@@ -559,57 +568,57 @@
    "escape": 0.3856
   },
   "hoy": {
-   "p_anuncio": 0.956,
-   "demora_semanas": 2.8981,
-   "escape": 0.3831
+   "p_anuncio": 0.9561,
+   "demora_semanas": 2.8976,
+   "escape": 0.383
   },
   "parametros_hoy": {
-   "c": 2.561,
+   "c": 2.564,
    "pi": 0.413,
    "b": 5,
-   "a": 1.983,
-   "g": 4.975,
+   "a": 1.987,
+   "g": 4.981,
    "s": 0.441
   },
   "entradas": [
    {
     "parametro": "pi",
     "motor": "conflicto",
-    "valor": -0.336,
+    "valor": -0.333,
     "k": 0.6,
-    "factor": 0.817,
+    "factor": 0.819,
     "efecto": "Más conflicto, más probabilidad de sanciones y cierres de fronteras"
    },
    {
     "parametro": "pi",
     "motor": "cooperacion",
-    "valor": -0.017,
+    "valor": -0.013,
     "k": -0.6,
-    "factor": 1.01,
+    "factor": 1.008,
     "efecto": "Más cooperación, menos sanciones"
    },
    {
     "parametro": "a",
     "motor": "cooperacion",
-    "valor": -0.017,
+    "valor": -0.013,
     "k": 0.5,
-    "factor": 0.992,
+    "factor": 0.994,
     "efecto": "Más cooperación, más apoyo al país que anuncia"
    },
    {
     "parametro": "g",
     "motor": "cooperacion",
-    "valor": -0.017,
+    "valor": -0.013,
     "k": 0.3,
-    "factor": 0.995,
+    "factor": 0.996,
     "efecto": "Más cooperación, más costo reputacional por ocultar"
    },
    {
     "parametro": "c",
     "motor": "prot",
-    "valor": -0.528,
+    "valor": -0.523,
     "k": 0.3,
-    "factor": 0.854,
+    "factor": 0.855,
     "efecto": "Más movilización, más costo político interno de anunciar"
    },
    {
@@ -621,14 +630,14 @@
     "efecto": "Más libertad de prensa, más fácil que se descubra un ocultamiento"
    }
   ],
-  "multiplicador": 0.9936,
+  "multiplicador": 0.9934,
   "en_pronostico": false,
   "validacion": {
    "estado": "historial_insuficiente",
    "mensaje": "El equilibrio de hoy se muestra siempre; su efecto entra al pronóstico solo cuando el motor del juego se valide."
   }
  },
- "multiplicador": 1.0,
+ "multiplicador": 0.9871,
  "pronostico": {
   "cualquiera": {
    "anio_50": 2041,
@@ -636,8 +645,8 @@
     2035,
     2054
    ],
-   "p_2027_2036": 0.3736,
-   "p_2027": 0.0451,
+   "p_2027_2036": 0.3701,
+   "p_2027": 0.0445,
    "curva": {
     "anios": [
      2027,
@@ -691,168 +700,168 @@
      2075
     ],
     "media": [
-     0.0451,
-     0.0882,
-     0.1296,
-     0.1691,
-     0.207,
-     0.2433,
-     0.2781,
-     0.3113,
-     0.3432,
-     0.3736,
-     0.4028,
-     0.4307,
-     0.4574,
-     0.4829,
-     0.5073,
-     0.5306,
-     0.5529,
-     0.5742,
-     0.5946,
-     0.614,
-     0.6326,
-     0.6504,
-     0.6673,
-     0.6834,
-     0.6988,
-     0.7136,
-     0.7276,
-     0.7409,
-     0.7537,
-     0.7658,
-     0.7774,
-     0.7884,
-     0.7989,
-     0.8089,
-     0.8184,
-     0.8274,
-     0.836,
-     0.8442,
-     0.852,
-     0.8594,
-     0.8664,
-     0.8731,
-     0.8795,
-     0.8855,
-     0.8912,
-     0.8967,
-     0.9018,
-     0.9067,
-     0.9114
+     0.0445,
+     0.0872,
+     0.128,
+     0.1672,
+     0.2047,
+     0.2407,
+     0.2752,
+     0.3082,
+     0.3398,
+     0.3701,
+     0.399,
+     0.4268,
+     0.4534,
+     0.4788,
+     0.5031,
+     0.5264,
+     0.5487,
+     0.57,
+     0.5903,
+     0.6098,
+     0.6284,
+     0.6461,
+     0.6631,
+     0.6793,
+     0.6948,
+     0.7095,
+     0.7236,
+     0.7371,
+     0.7499,
+     0.7621,
+     0.7737,
+     0.7848,
+     0.7954,
+     0.8055,
+     0.8151,
+     0.8242,
+     0.8329,
+     0.8412,
+     0.849,
+     0.8565,
+     0.8636,
+     0.8704,
+     0.8768,
+     0.883,
+     0.8888,
+     0.8943,
+     0.8995,
+     0.9045,
+     0.9093
     ],
     "p10": [
-     0.0205,
-     0.0409,
-     0.0613,
-     0.0813,
-     0.1013,
-     0.1214,
-     0.1415,
-     0.1613,
-     0.1807,
-     0.2002,
-     0.2198,
-     0.2391,
-     0.2575,
-     0.2755,
-     0.2947,
-     0.3124,
-     0.3304,
-     0.3479,
-     0.3653,
-     0.3835,
-     0.4019,
-     0.4183,
-     0.4337,
-     0.4496,
-     0.4642,
-     0.4797,
-     0.4946,
-     0.5102,
-     0.525,
-     0.5386,
-     0.5529,
-     0.5674,
-     0.5799,
-     0.5941,
-     0.6067,
-     0.6186,
-     0.6295,
-     0.642,
-     0.6535,
-     0.6657,
-     0.6779,
-     0.6887,
-     0.7015,
-     0.7126,
-     0.7239,
-     0.7349,
-     0.7447,
-     0.7543,
-     0.7643
+     0.0202,
+     0.0403,
+     0.0605,
+     0.0803,
+     0.1,
+     0.1199,
+     0.1398,
+     0.1594,
+     0.1786,
+     0.1979,
+     0.2173,
+     0.2364,
+     0.2546,
+     0.2725,
+     0.2915,
+     0.3091,
+     0.3269,
+     0.3443,
+     0.3616,
+     0.3796,
+     0.3979,
+     0.4142,
+     0.4296,
+     0.4453,
+     0.4598,
+     0.4753,
+     0.4902,
+     0.5057,
+     0.5204,
+     0.534,
+     0.5483,
+     0.5626,
+     0.5752,
+     0.5893,
+     0.6019,
+     0.6138,
+     0.6247,
+     0.6373,
+     0.6487,
+     0.6609,
+     0.6732,
+     0.684,
+     0.6968,
+     0.708,
+     0.7192,
+     0.7303,
+     0.7402,
+     0.7498,
+     0.7599
     ],
     "p90": [
-     0.0736,
-     0.1426,
-     0.2072,
-     0.2677,
-     0.3247,
-     0.3776,
-     0.4273,
-     0.4741,
-     0.5175,
-     0.5599,
-     0.5962,
-     0.6328,
-     0.6655,
-     0.6967,
-     0.7226,
-     0.7493,
-     0.774,
-     0.7949,
-     0.8149,
-     0.8337,
-     0.85,
-     0.8658,
-     0.8794,
-     0.8913,
-     0.9031,
-     0.914,
-     0.9239,
-     0.9328,
-     0.9405,
-     0.9473,
-     0.9533,
-     0.9587,
-     0.9641,
-     0.9691,
-     0.973,
-     0.9762,
-     0.9791,
-     0.9816,
-     0.9841,
-     0.9862,
-     0.9883,
-     0.9902,
-     0.9916,
-     0.9928,
-     0.9939,
-     0.9949,
-     0.9957,
-     0.9964,
-     0.997
+     0.0727,
+     0.1409,
+     0.2048,
+     0.2648,
+     0.3213,
+     0.3738,
+     0.4232,
+     0.4697,
+     0.5129,
+     0.5552,
+     0.5914,
+     0.628,
+     0.6608,
+     0.692,
+     0.7179,
+     0.7448,
+     0.7696,
+     0.7906,
+     0.8108,
+     0.8298,
+     0.8463,
+     0.8622,
+     0.8761,
+     0.8881,
+     0.9001,
+     0.9112,
+     0.9213,
+     0.9304,
+     0.9383,
+     0.9452,
+     0.9514,
+     0.957,
+     0.9626,
+     0.9676,
+     0.9717,
+     0.975,
+     0.978,
+     0.9806,
+     0.9832,
+     0.9854,
+     0.9876,
+     0.9896,
+     0.9911,
+     0.9924,
+     0.9935,
+     0.9945,
+     0.9954,
+     0.9961,
+     0.9967
     ]
    }
   },
   "severa": {
-   "anio_50": 2057,
+   "anio_50": 2058,
    "rango_80": [
     2042,
     null
    ],
-   "p_2027_2036": 0.1935,
-   "p_2027": 0.0208,
+   "p_2027_2036": 0.1914,
+   "p_2027": 0.0206,
    "curva": {
     "anios": [
      2027,
@@ -906,157 +915,157 @@
      2075
     ],
     "media": [
-     0.0208,
-     0.0413,
-     0.0615,
-     0.0813,
-     0.1008,
-     0.12,
-     0.1388,
-     0.1574,
-     0.1756,
-     0.1935,
-     0.2111,
-     0.2285,
-     0.2455,
-     0.2622,
-     0.2786,
-     0.2947,
-     0.3106,
-     0.3261,
-     0.3414,
-     0.3564,
-     0.3711,
-     0.3855,
-     0.3997,
-     0.4136,
-     0.4273,
-     0.4406,
-     0.4538,
-     0.4666,
-     0.4793,
-     0.4916,
-     0.5037,
-     0.5156,
-     0.5272,
-     0.5386,
-     0.5498,
-     0.5607,
-     0.5714,
-     0.5819,
-     0.5922,
-     0.6022,
-     0.612,
-     0.6216,
-     0.631,
-     0.6402,
-     0.6492,
-     0.6579,
-     0.6665,
-     0.6749,
-     0.6831
+     0.0206,
+     0.0408,
+     0.0607,
+     0.0803,
+     0.0996,
+     0.1186,
+     0.1372,
+     0.1556,
+     0.1736,
+     0.1914,
+     0.2089,
+     0.226,
+     0.2429,
+     0.2595,
+     0.2758,
+     0.2918,
+     0.3075,
+     0.323,
+     0.3382,
+     0.3531,
+     0.3677,
+     0.3821,
+     0.3962,
+     0.41,
+     0.4236,
+     0.437,
+     0.45,
+     0.4629,
+     0.4755,
+     0.4878,
+     0.4999,
+     0.5118,
+     0.5234,
+     0.5348,
+     0.5459,
+     0.5568,
+     0.5675,
+     0.578,
+     0.5883,
+     0.5983,
+     0.6082,
+     0.6178,
+     0.6272,
+     0.6364,
+     0.6454,
+     0.6542,
+     0.6628,
+     0.6712,
+     0.6794
     ],
     "p10": [
-     0.0064,
-     0.0129,
-     0.0194,
-     0.026,
-     0.0327,
-     0.0394,
-     0.0463,
-     0.0533,
-     0.0602,
-     0.067,
-     0.074,
-     0.0811,
-     0.0879,
-     0.0949,
-     0.1021,
-     0.1091,
-     0.1168,
-     0.1246,
-     0.1321,
-     0.1393,
-     0.1469,
-     0.1541,
-     0.1613,
-     0.1688,
-     0.1758,
-     0.1835,
-     0.1913,
-     0.199,
-     0.2069,
-     0.2148,
-     0.2229,
-     0.231,
-     0.2391,
-     0.2474,
-     0.2553,
-     0.2634,
-     0.2702,
-     0.277,
-     0.2841,
-     0.292,
-     0.3017,
-     0.3109,
-     0.3197,
-     0.3278,
-     0.3355,
-     0.3427,
-     0.352,
-     0.3602,
-     0.3681
+     0.0063,
+     0.0127,
+     0.0191,
+     0.0257,
+     0.0323,
+     0.0389,
+     0.0457,
+     0.0527,
+     0.0594,
+     0.0662,
+     0.0731,
+     0.0801,
+     0.0869,
+     0.0937,
+     0.1009,
+     0.1078,
+     0.1154,
+     0.1231,
+     0.1305,
+     0.1376,
+     0.1452,
+     0.1522,
+     0.1593,
+     0.1668,
+     0.1737,
+     0.1813,
+     0.189,
+     0.1967,
+     0.2045,
+     0.2123,
+     0.2203,
+     0.2284,
+     0.2364,
+     0.2446,
+     0.2524,
+     0.2605,
+     0.2672,
+     0.2739,
+     0.281,
+     0.2889,
+     0.2985,
+     0.3076,
+     0.3163,
+     0.3243,
+     0.332,
+     0.3392,
+     0.3484,
+     0.3565,
+     0.3643
     ],
     "p90": [
-     0.04,
-     0.0792,
-     0.1175,
-     0.1545,
-     0.1899,
-     0.2239,
-     0.2569,
-     0.2901,
-     0.3218,
-     0.3524,
-     0.3829,
-     0.4123,
-     0.4407,
-     0.4681,
-     0.4926,
-     0.5174,
-     0.5407,
-     0.5627,
-     0.5832,
-     0.6045,
-     0.6262,
-     0.6477,
-     0.6674,
-     0.6868,
-     0.7067,
-     0.7243,
-     0.7412,
-     0.7564,
-     0.7706,
-     0.7838,
-     0.7965,
-     0.8104,
-     0.8231,
-     0.8346,
-     0.8461,
-     0.856,
-     0.8662,
-     0.8755,
-     0.8842,
-     0.8928,
-     0.9002,
-     0.9075,
-     0.915,
-     0.9217,
-     0.9278,
-     0.9339,
-     0.9396,
-     0.9447,
-     0.9492
+     0.0395,
+     0.0783,
+     0.1161,
+     0.1527,
+     0.1877,
+     0.2214,
+     0.254,
+     0.2869,
+     0.3183,
+     0.3487,
+     0.379,
+     0.4083,
+     0.4365,
+     0.4638,
+     0.4882,
+     0.5129,
+     0.5361,
+     0.558,
+     0.5785,
+     0.5998,
+     0.6214,
+     0.6429,
+     0.6626,
+     0.682,
+     0.702,
+     0.7197,
+     0.7367,
+     0.7519,
+     0.7662,
+     0.7795,
+     0.7923,
+     0.8063,
+     0.8191,
+     0.8307,
+     0.8423,
+     0.8524,
+     0.8627,
+     0.8721,
+     0.8809,
+     0.8897,
+     0.8972,
+     0.9046,
+     0.9123,
+     0.9191,
+     0.9253,
+     0.9315,
+     0.9374,
+     0.9426,
+     0.9472
     ]
    }
   }
@@ -1278,6 +1287,11 @@
    "fecha": "2026-12-23",
    "anio_50": 2041,
    "p_2027_2036": 0.3736
+  },
+  {
+   "fecha": "2026-12-25",
+   "anio_50": 2041,
+   "p_2027_2036": 0.3701
   }
  ],
  "series": {
@@ -1397,6 +1411,10 @@
    [
     "2026-12-23",
     0.087
+   ],
+   [
+    "2026-12-25",
+    0.113
    ]
   ],
   "resp_europa": [
@@ -1515,6 +1533,10 @@
    [
     "2026-12-23",
     -0.37
+   ],
+   [
+    "2026-12-25",
+    -0.217
    ]
   ],
   "ili_eeuu": [
@@ -1633,6 +1655,10 @@
    [
     "2026-12-23",
     0.045
+   ],
+   [
+    "2026-12-25",
+    0.045
    ]
   ],
   "movilizacion_global": [
@@ -1747,6 +1773,10 @@
    [
     "2026-12-23",
     -0.528
+   ],
+   [
+    "2026-12-25",
+    -0.523
    ]
   ],
   "eeuu_iran": [
@@ -1857,6 +1887,10 @@
    [
     "2026-12-23",
     0.759
+   ],
+   [
+    "2026-12-25",
+    0.813
    ]
   ],
   "cooperacion_global": [
@@ -1967,6 +2001,10 @@
    [
     "2026-12-23",
     -0.017
+   ],
+   [
+    "2026-12-25",
+    -0.013
    ]
   ],
   "movilizacion_latam": [
@@ -2073,6 +2111,10 @@
    [
     "2026-12-23",
     -0.625
+   ],
+   [
+    "2026-12-25",
+    -0.643
    ]
   ],
   "movilizacion_europa_oeste": [
@@ -2179,6 +2221,10 @@
    [
     "2026-12-23",
     -0.41
+   ],
+   [
+    "2026-12-25",
+    -0.405
    ]
   ],
   "movilizacion_europa_este": [
@@ -2285,6 +2331,10 @@
    [
     "2026-12-23",
     -0.518
+   ],
+   [
+    "2026-12-25",
+    -0.504
    ]
   ],
   "conflicto_global": [
@@ -2391,6 +2441,10 @@
    [
     "2026-12-23",
     -0.336
+   ],
+   [
+    "2026-12-25",
+    -0.333
    ]
   ],
   "goldstein_otros": [
@@ -2497,6 +2551,10 @@
    [
     "2026-12-23",
     -0.008
+   ],
+   [
+    "2026-12-25",
+    0.028
    ]
   ],
   "goldstein_rusos": [
@@ -2603,6 +2661,10 @@
    [
     "2026-12-23",
     -0.316
+   ],
+   [
+    "2026-12-25",
+    -0.279
    ]
   ],
   "goldstein_chinos": [
@@ -2709,6 +2771,10 @@
    [
     "2026-12-23",
     0.33
+   ],
+   [
+    "2026-12-25",
+    0.347
    ]
   ],
   "conflicto_rusos": [
@@ -2815,6 +2881,10 @@
    [
     "2026-12-23",
     0.116
+   ],
+   [
+    "2026-12-25",
+    0.131
    ]
   ],
   "conflicto_chinos": [
@@ -2921,6 +2991,10 @@
    [
     "2026-12-23",
     0.034
+   ],
+   [
+    "2026-12-25",
+    0.165
    ]
   ],
   "conflicto_otros": [
@@ -3027,6 +3101,10 @@
    [
     "2026-12-23",
     -0.362
+   ],
+   [
+    "2026-12-25",
+    -0.361
    ]
   ],
   "alimentos_fao": [
@@ -3132,6 +3210,10 @@
    ],
    [
     "2026-12-23",
+    0.445
+   ],
+   [
+    "2026-12-25",
     0.445
    ]
   ],
@@ -3239,6 +3321,10 @@
    [
     "2026-12-23",
     0.317
+   ],
+   [
+    "2026-12-25",
+    0.317
    ]
   ],
   "prensa_rsf": [
@@ -3344,6 +3430,10 @@
    ],
    [
     "2026-12-23",
+    -0.415
+   ],
+   [
+    "2026-12-25",
     -0.415
    ]
   ]
